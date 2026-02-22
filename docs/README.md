@@ -16,6 +16,10 @@ Welcome to the documentation for the Transformer Models Educational Web Applicat
 
 - [Interactive Components](./components/interactive-components.md) - Documentation for the main interactive components
 
+### Ignition Integration
+
+- [TypeScript to Perspective Converter](./ignition/typescript-to-perspective-converter.md) - Comprehensive guide for converting this TypeScript/React fullstack application to an Ignition Perspective module, including Views, Pages, App navigation, Gateway scripting, and a custom Tag Provider that exposes TypeScript types as Ignition tags
+
 ## About the Application
 
 This educational web application explains how transformer-based language models work, with interactive visualizations and code examples. It aims to help users understand the inner workings of modern language models through:
